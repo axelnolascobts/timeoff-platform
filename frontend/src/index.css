@@ -1,0 +1,98 @@
+:root {
+  --primary-gray: #f2f2f2;
+  --primary-white: #fff;
+  --text-gray: #808080;
+  --text-blue: #171f5e;
+  --button-primary-submit: #38b872;
+  --button-secondary-submit: #31a063;
+  --button-primary-hover: #2e9960;
+  --button-danger: #e74c3c;
+  --button-danger-hover: #c0392b;
+  --primary-text-font: "Alan Sans", sans-serif;
+  --title-size: 20px;
+  --title-weight: bold;
+  --subtitle-size: 16px;
+  --subtitle-weight: 500;
+  --text-size: 14px;
+  --text-weight: 400;
+  /* Status badge variables for all states */
+  --status-requested-color: #1976d2;
+  --status-requested-bg-color: #e3f2fd;
+  --status-pending-color: #757575;
+  --status-pending-bg-color: #E0E0E0;
+  --status-submitted-color: #42A5F5;
+  --status-submitted-bg-color: #BBDEFB;
+  --status-in-review-color: #1E88E5;
+  --status-in-review-bg-color: #90CAF9;
+  --status-approved-color: #388E3C;
+  --status-approved-bg-color: #C8E6C9;
+  --status-denied-color: #c62828;
+  --status-denied-bg-color: #ffcdd2;
+  --status-unknown-color: #BDBDBD;
+  --status-unknown-bg-color: #F5F5F5;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background-color: #f2f2f2; 
+}
+
+#root {
+  height: 100%;
+  background-color: #f2f2f2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Responsive font sizes */
+
+/* Mobile Small */
+@media (max-width: 480px) {
+  :root {
+    --title-size: 14px;
+    --subtitle-size: 13px;
+    --text-size: 11px;
+  }
+}
+
+/* Mobile Large */
+@media (min-width: 481px) and (max-width: 768px) {
+  :root {
+    --title-size: 16px;
+    --subtitle-size: 14px;
+    --text-size: 12px;
+  }
+}
+
+/* Tablet */
+@media (min-width: 769px) and (max-width: 1024px) {
+  :root {
+    --title-size: 18px;
+    --subtitle-size: 15px;
+    --text-size: 13px;
+  }
+}
+
+/* Desktop Large */
+@media (min-width: 1441px) and (max-width: 2559px) {
+  :root {
+    --title-size: 21px;
+    --subtitle-size: 17px;
+    --text-size: 15px;
+  }
+}
+
+/* Desktop Extra Large */
+@media (min-width: 2560px) {
+  :root {
+    --title-size: 24px;
+    --subtitle-size: 19px;
+    --text-size: 16px;
+  }
+}

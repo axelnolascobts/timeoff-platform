@@ -1,0 +1,19 @@
+# Node modules
+node_modules/
+
+# Environment files
+.env
+.env.*
+
+# Uploaded files
+public/uploads/
+
+
+# Build output
+dist/
+
+# macOS
+.DS_Store
+
+# Editor settings
+.vscode/

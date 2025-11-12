@@ -1,0 +1,157 @@
+.newUserBtn {
+  background: var(--button-primary-submit);
+  color: var(--primary-white);
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: var(--title-weight);
+  font-size: var(--text-size);
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.newUserBtn:hover {
+  background: var(--button-secondary-submit);
+}
+
+.submitBtn,
+.deleteBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 20px;
+  font-size: var(--subtitle-size);
+  font-weight: var(--subtitle-weight);
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+  min-width: 120px;
+  justify-content: center;
+}
+
+.submitBtn {
+  background-color: var(--button-primary-submit);
+  color: var(--primary-white);
+}
+
+.submitBtn:hover {
+  background-color: var(--button-secondary-submit);
+}
+
+.submitBtn:active {
+  transform: scale(0.97);
+}
+
+.deleteBtn {
+  background-color: var(--text-gray);
+  color: var(--primary-white);
+}
+
+.deleteBtn:hover {
+  background-color: var(--text-blue);
+}
+
+.deleteBtn:active {
+  transform: scale(0.97);
+}
+
+.submitBtn svg,
+.deleteBtn svg {
+  width: 18px;
+  height: 18px;
+}
+.dangerBtn {
+  background-color: var(--button-danger);
+  color: var(--primary-white);
+}
+
+.dangerBtn:hover {
+  background-color: var(--button-danger-hover);
+}
+
+.editButton,
+.deleteButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  width: 32px;
+  height: 32px;
+}
+
+.editButton {
+  background-color: #007bff;
+  color: white;
+}
+
+.editButton:hover {
+  background-color: #0056b3;
+}
+
+.editButton svg,
+.deleteButton svg {
+  width: 16px;
+  height: 16px;
+}
+
+.userAccessBtn {
+  color: var(--primary-white);
+  border-radius: 10px;
+  padding: 6px;
+  background-color: var(--text-blue);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  min-width: auto;
+}
+
+.userAccessBtn:hover {
+  background-color: var(--button-secondary-submit);
+}
+
+.userAccessBtn svg {
+  width: 22px;
+  height: 22px;
+}
+
+.userAccessBtn.deleteBtn svg {
+  width: 22px;
+  height: 22px;
+}
+
+.userAccessBtn.deleteBtn {
+  padding: 6px;
+  border-radius: 10px;
+  width: auto;
+  min-width: auto;
+  background-color: var(--text-gray);
+}
+
+.backButton {
+  background: var(--primary-gray);
+  border: 1px solid var(--primary-gray);
+  border-radius: 8px;
+  padding: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  color: var(--secondary-text-color);
+}
+
+.backButton:hover {
+  background-color: #e0e0e0;
+  transform: translateY(-1px);
+}

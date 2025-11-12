@@ -1,0 +1,105 @@
+.functionsBar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  width: 100%;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+
+.listResults {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  min-height: 320px; /* ensure pagination sits at the bottom consistently */
+}
+
+.userInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.userInfo h3 {
+  margin: 0;
+  font-size: var(--subtitle-size);
+  font-weight: var(--subtitle-weight);
+  color: var(--text-blue);
+}
+
+.userInfo h4 {
+  margin: 0;
+  font-size: var(--text-size);
+  font-weight: var(--text-weight);
+  color: var(--text-gray);
+}
+
+.userOffice {
+  flex: 1;
+  text-align: center;
+  font-size: var(--text-size);
+  font-weight: var(--text-weight);
+  color: var(--text-gray);
+}
+
+.userBtns {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+/* Spacing for inline change-request note under holiday description */
+.holidayChangeNote {
+  margin-top: 6px;
+}
+
+/* ===== User Requests History (modal) ===== */
+.historyList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.historyItem {
+  border: 1px solid var(--primary-gray);
+  border-radius: 8px;
+  padding: 12px;
+  background: #fff;
+}
+
+.historyItem__title {
+  font-weight: 600;
+  color: var(--text-blue);
+  margin-bottom: 4px;
+}
+
+.historyItem__desc {
+  font-size: 14px;
+  color: var(--text-gray);
+}
+
+.historyItem__meta {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.historyItem__metaItem {
+  font-size: 12px;
+  color: var(--text-gray);
+}
+
+.historyItem__reason {
+  white-space: pre-wrap;
+}
+
+/* Spacing for retry button in error blocks */
+.retryBtnSpacing {
+  margin-top: 15px;
+}

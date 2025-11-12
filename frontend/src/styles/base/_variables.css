@@ -1,0 +1,31 @@
+/* Theme variables */
+:root {
+  --primary-gray: #f2f2f2;
+  --primary-white: #fff;
+  --text-gray: #808080;
+  --text-blue: #171f5e;
+  --button-primary-submit: #38b872;
+  --button-secondary-submit: #31a063;
+  --button-primary-hover: #2e9960;
+  --button-danger: #e74c3c;
+  --button-danger-hover: #c0392b;
+  --primary-text-font: "Alan Sans", sans-serif;
+  --title-size: 20px;
+  --title-weight: bold;
+  --subtitle-size: 16px;
+  --subtitle-weight: 500;
+  --text-size: 14px;
+  --text-weight: 400;
+  --status-pending-color: #757575;
+  --status-pending-bg-color: #E0E0E0;
+  --status-submitted-color: #42A5F5;
+  --status-submitted-bg-color: #BBDEFB;
+  --status-in-review-color: #1E88E5;
+  --status-in-review-bg-color: #90CAF9;
+  --status-approved-color: #388E3C;
+  --status-approved-bg-color: #C8E6C9;
+  --status-denied-color: #757575;
+  --status-denied-bg-color: #E0E0E0;
+  --status-unknown-color: #BDBDBD;
+  --status-unknown-bg-color: #F5F5F5;
+}

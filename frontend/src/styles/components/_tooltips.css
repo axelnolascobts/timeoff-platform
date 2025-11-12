@@ -1,0 +1,96 @@
+/* Lightweight tooltip utility using the data-tooltip attribute */
+[data-tooltip] {
+  position: relative;
+}
+
+[data-tooltip]::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(23, 31, 94, 0.95);
+  color: #fff;
+  font-size: 12px;
+  line-height: 1;
+  padding: 6px 8px;
+  border-radius: 6px;
+  white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+  z-index: 1000;
+}
+
+[data-tooltip]::before {
+  content: "";
+  position: absolute;
+  bottom: calc(100% + 4px);
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 6px;
+  border-style: solid;
+  border-color: rgba(23, 31, 94, 0.95) transparent transparent transparent;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+  z-index: 1000;
+}
+
+/* Show on hover or keyboard focus */
+[data-tooltip]:hover::after,
+[data-tooltip]:focus-visible::after,
+[data-tooltip]:hover::before,
+[data-tooltip]:focus-visible::before {
+  opacity: 1;
+}
+
+/* Optional placement override */
+[data-tooltip-pos="right"]::after {
+  left: calc(100% + 8px);
+  bottom: 50%;
+  transform: translateY(50%);
+}
+[data-tooltip-pos="right"]::before {
+  left: calc(100% + 4px);
+  bottom: 50%;
+  transform: translateY(50%);
+  border-color: transparent transparent transparent rgba(23, 31, 94, 0.95);
+}
+
+[data-tooltip-pos="left"]::after {
+  left: auto;
+  right: calc(100% + 8px);
+  bottom: 50%;
+  transform: translateY(50%);
+}
+[data-tooltip-pos="left"]::before {
+  left: auto;
+  right: calc(100% + 4px);
+  bottom: 50%;
+  transform: translateY(50%);
+  border-color: transparent rgba(23, 31, 94, 0.95) transparent transparent;
+}
+
+/* Bottom placement */
+[data-tooltip-pos="bottom"]::after {
+  top: calc(100% + 8px);
+  bottom: auto;
+  left: 50%;
+  transform: translateX(-50%);
+}
+[data-tooltip-pos="bottom"]::before {
+  top: calc(100% + 4px);
+  bottom: auto;
+  left: 50%;
+  transform: translateX(-50%);
+  border-color: rgba(23, 31, 94, 0.95) transparent transparent transparent;
+}
+
+/* Prevent clipping in containers */
+.headerBase [data-tooltip]::after,
+.headerBase [data-tooltip]::before,
+.sideMain [data-tooltip]::after,
+.sideMain [data-tooltip]::before {
+  z-index: 2000;
+}

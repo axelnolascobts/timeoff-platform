@@ -1,0 +1,46 @@
+/* Responsive font sizes */
+
+/* Mobile Small */
+@media (max-width: 480px) {
+  :root {
+    --title-size: 14px;
+    --subtitle-size: 13px;
+    --text-size: 11px;
+  }
+}
+
+/* Mobile Large */
+@media (min-width: 481px) and (max-width: 768px) {
+  :root {
+    --title-size: 16px;
+    --subtitle-size: 14px;
+    --text-size: 12px;
+  }
+}
+
+/* Tablet */
+@media (min-width: 769px) and (max-width: 1024px) {
+  :root {
+    --title-size: 18px;
+    --subtitle-size: 15px;
+    --text-size: 13px;
+  }
+}
+
+/* Desktop Large */
+@media (min-width: 1441px) and (max-width: 2559px) {
+  :root {
+    --title-size: 21px;
+    --subtitle-size: 17px;
+    --text-size: 15px;
+  }
+}
+
+/* Desktop Extra Large */
+@media (min-width: 2560px) {
+  :root {
+    --title-size: 24px;
+    --subtitle-size: 19px;
+    --text-size: 16px;
+  }
+}

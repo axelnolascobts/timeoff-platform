@@ -1,0 +1,14 @@
+
+# Node modules
+node_modules/
+dist/
+.vite/
+
+# Environment files
+.env.development
+
+# OS
+.DS_Store
+
+# Editor settings
+.vscode/

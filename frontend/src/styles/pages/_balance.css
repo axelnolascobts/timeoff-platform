@@ -1,0 +1,564 @@
+/* Balance Access Page Styles */
+
+/* Balance Summary Section */
+.balance-summary {
+  padding: 10px 20px 20px 20px;
+  height: 100%;
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+.listResults .balance-summary {
+  display: block;
+}
+
+.contentMain .listResults {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.balance-summary h2 {
+  color: var(--text-blue);
+  margin: 0 0 15px 0;
+  font-size: var(--subtitle-size);
+  font-weight: var(--subtitle-weight);
+}
+
+.no-data {
+  text-align: center;
+  padding: 40px 20px;
+  background: var(--primary-gray);
+  border-radius: 10px;
+  color: var(--text-gray);
+  font-size: var(--text-size);
+  line-height: 1.5;
+}
+
+.no-data p {
+  margin: 8px 0;
+}
+
+/* Holidays Styles */
+.holidaysContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.monthSection {
+  background: var(--primary-white);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(23, 31, 94, 0.08);
+}
+
+.monthTitle {
+  color: var(--text-blue);
+  font-size: var(--subtitle-size);
+  font-weight: var(--subtitle-weight);
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--primary-gray);
+}
+
+.holidayGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.holidayCard {
+  background: var(--primary-white);
+  border: 1px solid var(--primary-gray);
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  gap: 16px;
+  transition: all 0.2s ease;
+}
+
+.holidayCard:hover {
+  border-color: var(--text-blue);
+  box-shadow: 0 4px 12px rgba(23, 31, 94, 0.1);
+}
+
+.holidayDate {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 60px;
+  padding: 8px;
+  background: var(--text-blue);
+  color: var(--primary-white);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.dayNumber {
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.dayName {
+  font-size: 12px;
+  text-transform: uppercase;
+  margin-top: 4px;
+}
+
+.holidayInfo {
+  flex: 1;
+}
+
+.holidayName {
+  color: var(--text-blue);
+  font-size: var(--subtitle-size);
+  font-weight: var(--subtitle-weight);
+  margin: 0 0 8px 0;
+}
+
+.holidayFullDate {
+  color: var(--text-gray);
+  font-size: var(--text-size);
+  margin: 0 0 4px 0;
+}
+
+.holidayDescription {
+  color: var(--text-gray);
+  font-size: var(--text-size);
+  margin: 0;
+  font-style: italic;
+}
+
+/* Balance Grid Layout */
+.balance-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .balance-grid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+  }
+}
+
+/* Balance Cards */
+.balance-card {
+  background: var(--primary-white);
+  border: 1px solid var(--primary-gray);
+  border-radius: 10px;
+  padding: 16px;
+  box-sizing: border-box;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .balance-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    border-color: var(--primary-gray);
+  }
+}
+
+.balance-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.balance-card-header h3 {
+  margin: 0;
+  color: var(--text-blue);
+  font-size: var(--subtitle-size);
+  font-weight: var(--subtitle-weight);
+  line-height: 1.3;
+  word-break: break-word;
+  flex: 1;
+}
+
+/* Minimum Notice Badge */
+.minimum-notice-badge {
+  background: var(--primary-gray);
+  border: 1px solid var(--text-gray);
+  border-radius: 6px;
+  padding: 3px 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 65px;
+  margin-left: 10px;
+}
+
+.minimum-notice-badge .badge-label {
+  font-size: calc(var(--text-size) - 2px);
+  color: var(--text-gray);
+  font-weight: var(--text-weight);
+  line-height: 1.2;
+  text-align: center;
+}
+
+.minimum-notice-badge .badge-value {
+  font-size: var(--text-size);
+  color: var(--text-blue);
+  font-weight: var(--subtitle-weight);
+  line-height: 1.1;
+  text-align: center;
+  margin-top: 1px;
+}
+
+/* Balance Details */
+.balance-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.balance-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2px 0;
+  font-size: var(--text-size);
+  line-height: 1.3;
+}
+
+.balance-row.total {
+  border-top: 1px solid var(--primary-gray);
+  padding-top: 6px;
+  margin-top: 6px;
+  font-weight: var(--subtitle-weight);
+}
+
+.balance-note {
+  margin-top: 8px;
+  padding: 8px;
+  background: #f8f9fa;
+  border-radius: 6px;
+  border-left: 3px solid var(--primary-blue);
+}
+
+.balance-note small {
+  color: #666 !important;
+  font-style: italic !important;
+}
+
+.balance-row span:first-child {
+  color: var(--text-gray);
+  font-weight: var(--text-weight);
+}
+
+.balance-row span:last-child {
+  font-weight: var(--subtitle-weight);
+  color: var(--text-blue);
+  text-align: right;
+}
+
+/* Negative values */
+.balance-row .negative {
+  color: var(--button-danger);
+  font-weight: var(--subtitle-weight);
+}
+
+/* Responsive Design */
+
+/* Desktop Large */
+@media (min-width: 1441px) {
+  .balance-grid {
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+  }
+
+  .balance-summary {
+    padding: 24px;
+  }
+
+  .balance-card {
+    padding: 24px;
+  }
+}
+
+/* Desktop Standard */
+@media (min-width: 1025px) and (max-width: 1440px) {
+  .balance-grid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 18px;
+  }
+
+  .balance-summary {
+    padding: 22px;
+  }
+}
+
+/* Tablet Breakpoint */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .balance-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 16px;
+  }
+
+  .balance-summary {
+    padding: 20px;
+  }
+}
+
+/* Mobile Large Breakpoint */
+@media (max-width: 768px) {
+  .balance-summary {
+    padding: 16px;
+  }
+
+  .balance-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-top: 16px;
+  }
+
+  .balance-card {
+    padding: 16px;
+  }
+
+  .balance-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .balance-card-header h3 {
+    font-size: calc(var(--subtitle-size) - 1px);
+  }
+
+  .minimum-notice-badge {
+    margin-left: 0;
+    align-self: flex-end;
+    min-width: 60px;
+    padding: 3px 6px;
+  }
+
+  .minimum-notice-badge .badge-label {
+    font-size: calc(var(--text-size) - 3px);
+  }
+
+  .minimum-notice-badge .badge-value {
+    font-size: calc(var(--text-size) - 1px);
+  }
+
+  .balance-row {
+    padding: 6px 0;
+  }
+
+  .balance-row span:first-child {
+    max-width: 60%;
+    word-wrap: break-word;
+  }
+
+  .balance-row span:last-child {
+    max-width: 35%;
+    text-align: right;
+  }
+}
+
+/* Mobile Small Breakpoint */
+@media (max-width: 480px) {
+  .balance-summary {
+    padding: 12px;
+  }
+
+  .balance-summary h2 {
+    font-size: calc(var(--subtitle-size) - 2px);
+    margin-bottom: 16px;
+  }
+
+  .balance-grid {
+    gap: 10px;
+    margin-top: 12px;
+  }
+
+  .balance-card {
+    padding: 14px;
+  }
+
+  .balance-card-header {
+    margin-bottom: 12px;
+  }
+
+  .balance-card-header h3 {
+    font-size: calc(var(--text-size) + 1px);
+    line-height: 1.2;
+  }
+
+  .minimum-notice-badge {
+    min-width: 55px;
+    padding: 2px 5px;
+  }
+
+  .minimum-notice-badge .badge-label {
+    font-size: calc(var(--text-size) - 4px);
+  }
+
+  .minimum-notice-badge .badge-value {
+    font-size: calc(var(--text-size) - 2px);
+  }
+
+  .balance-details {
+    gap: 6px;
+  }
+
+  .balance-row {
+    padding: 4px 0;
+    font-size: calc(var(--text-size) - 1px);
+  }
+
+  .balance-row.total {
+    margin-top: 6px;
+    padding-top: 6px;
+  }
+
+  .no-data {
+    padding: 30px 16px;
+    font-size: calc(var(--text-size) - 1px);
+  }
+}
+
+/* Extra Small Mobile */
+@media (max-width: 320px) {
+  .balance-summary {
+    padding: 10px;
+  }
+
+  .balance-card {
+    padding: 12px;
+  }
+
+  .balance-card-header h3 {
+    font-size: var(--text-size);
+  }
+
+  .minimum-notice-badge {
+    min-width: 50px;
+    padding: 2px 4px;
+  }
+
+  .minimum-notice-badge .badge-label {
+    font-size: calc(var(--text-size) - 5px);
+    line-height: 1.1;
+  }
+
+  .minimum-notice-badge .badge-value {
+    font-size: calc(var(--text-size) - 3px);
+    line-height: 1.1;
+  }
+
+  .balance-row {
+    font-size: calc(var(--text-size) - 2px);
+  }
+}
+
+/* Header Actions Styles */
+.contentMain .pageHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0 15px 0;
+  gap: 15px;
+  margin: 0;
+  border-bottom: 1px solid var(--primary-gray);
+  flex-shrink: 0;
+}
+
+.contentMain:has(.pageHeader) {
+  padding-top: 10px;
+}
+.contentMain.with-page-header {
+  padding-top: 10px;
+}
+.contentMain.balance-view {
+  padding-top: 15px;
+}
+
+.contentMain.balance-view .balance-summary {
+  padding-top: 5px;
+}
+
+.contentMain.balance-view .balance-summary h2 {
+  margin-bottom: 15px;
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.headerActions button {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  font-size: var(--text-size);
+  font-weight: var(--subtitle-weight);
+}
+
+.headerActions .submitBtn {
+  background-color: var(--button-primary-submit);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.headerActions .submitBtn:hover {
+  background-color: var(--button-primary-hover);
+}
+
+.headerActions .newUserBtn {
+  background-color: var(--button-primary-submit);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.headerActions .newUserBtn:hover {
+  background-color: var(--button-primary-hover);
+}
+
+@media (max-width: 768px) {
+  .pageHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .headerActions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .headerActions button {
+    font-size: calc(var(--text-size) - 1px);
+    padding: 8px 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .headerActions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .headerActions button {
+    width: 100%;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,480 @@
+/* Modals */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(23, 31, 94, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease-in-out;
+  overflow: hidden; 
+  scrollbar-width: none;
+}
+
+.modalOverlay::-webkit-scrollbar {
+  display: none;
+}
+
+.modalContent {
+  background: var(--primary-white);
+  border-radius: 16px;
+  width: 90%;
+  max-width: 700px;
+  height: auto;
+  max-height: 85vh;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  font-family: var(--primary-text-font);
+}
+
+/* Compact modal */
+.modalContent-compact {
+  height: auto;
+  max-height: 75vh;
+  min-height: 0;
+  max-width: 500px;
+}
+
+.modalContent-compact .formContainer {
+  padding: 15px !important;
+  gap: 15px !important;
+}
+
+.modalContent-compact .modalBody {
+  padding: 15px !important;
+}
+
+.modalContent-compact .infoBox {
+  margin-bottom: 15px;
+  padding: 12px !important;
+}
+
+.modalBody {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 20px;
+  font-size: var(--text-size);
+  min-height: 0;
+  scrollbar-gutter: stable;
+}
+
+/* Scrollbar styling */
+.modalBody::-webkit-scrollbar {
+  width: 8px;
+}
+
+.modalBody::-webkit-scrollbar-track {
+  background: #f8f9fa;
+  border-radius: 4px;
+  margin: 4px 0;
+}
+
+.modalBody::-webkit-scrollbar-thumb {
+  background: #cbd5e0;
+  border-radius: 4px;
+  border: 1px solid #e2e8f0;
+}
+
+.modalBody::-webkit-scrollbar-thumb:hover {
+  background: #a0aec0;
+}
+
+.modalBody::-webkit-scrollbar-thumb:active {
+  background: #718096;
+}
+
+/* Firefox scrollbar */
+.modalBody {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e0 #f8f9fa;
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f9f9f9;
+  border-bottom: 1px solid var(--primary-gray);
+  padding: 12px 20px;
+  color: var(--text-blue);
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.modalHeaderLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logoHeader {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.modalHeader h2 {
+  font-size: var(--title-size);
+  font-weight: var(--title-weight);
+  margin: 0;
+  color: var(--text-blue);
+}
+
+.closeBtn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: var(--text-gray);
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease-in-out, color 0.2s;
+}
+
+.closeBtn:hover {
+  background: rgba(0, 0, 0, 0.05);
+  color: var(--button-primary-submit);
+}
+
+.modalFooter {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 16px 20px;
+  background-color: #f9f9f9;
+  border-top: 1px solid var(--primary-gray);
+  flex-shrink: 0;
+  min-height: 60px;
+  align-items: center;
+}
+
+/* Responsive Modal Styles */
+@media (max-width: 768px) {
+  .modalContent {
+    width: 95%;
+    max-height: 90vh;
+    max-width: none;
+    border-radius: 12px;
+  }
+
+  .modalHeader {
+    padding: 12px 16px;
+  }
+
+  .modalHeader h2 {
+    font-size: var(--title-size);
+  }
+
+  .logoHeader {
+    width: 28px;
+    height: 28px;
+  }
+
+  .closeBtn {
+    width: 28px;
+    height: 28px;
+    font-size: 1.2rem;
+  }
+
+  .modalBody {
+    padding: 16px;
+    font-size: var(--text-size);
+  }
+
+  .modalFooter {
+    padding: 12px 16px;
+    gap: 8px;
+    flex-direction: column-reverse;
+    min-height: 70px;
+  }
+
+  .modalFooter button {
+    width: 100%;
+    margin: 0;
+    font-size: var(--text-size);
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .modalContent {
+    width: 85%;
+    max-width: 750px;
+    max-height: 85vh;
+  }
+
+  .modalHeader h2 {
+    font-size: var(--title-size);
+  }
+
+  .modalBody {
+    font-size: var(--text-size);
+    padding: 18px;
+  }
+
+  .modalFooter {
+    padding: 14px 20px;
+  }
+
+  .modalFooter button {
+    font-size: var(--text-size);
+  }
+}
+
+@media (min-width: 1441px) {
+  .modalContent {
+    max-width: 700px;
+    max-height: 80vh;
+  }
+
+  .modalHeader {
+    padding: 14px 20px;
+  }
+
+  .modalHeader h2 {
+    font-size: var(--title-size);
+  }
+
+  .logoHeader {
+    width: 32px;
+    height: 32px;
+  }
+
+  .closeBtn {
+    width: 30px;
+    height: 30px;
+    font-size: 1.3rem;
+  }
+
+  .modalBody {
+    padding: 22px;
+    font-size: var(--text-size);
+  }
+
+  .modalFooter {
+    padding: 16px 20px;
+    gap: 12px;
+  }
+
+  .modalFooter button {
+    font-size: var(--text-size);
+  }
+}
+
+@media (min-width: 2560px) {
+  .modalContent {
+    max-width: 750px;
+    max-height: 75vh;
+  }
+
+  .modalHeader {
+    padding: 16px 24px;
+  }
+
+  .modalHeader h2 {
+    font-size: var(--title-size);
+  }
+
+  .logoHeader {
+    width: 36px;
+    height: 36px;
+  }
+
+  .closeBtn {
+    width: 34px;
+    height: 34px;
+    font-size: 1.4rem;
+  }
+
+  .modalBody {
+    padding: 24px;
+    font-size: var(--text-size);
+  }
+
+  .modalFooter {
+    padding: 18px 24px;
+    gap: 14px;
+  }
+
+  .modalFooter button {
+    font-size: var(--text-size);
+  }
+}
+
+.statusBadge {
+  padding: 4px 8px; 
+  border-radius: 4px;
+  text-align: center;
+  margin: 0 auto 12px auto; 
+  font-weight: 500; 
+  max-width: 160px; 
+  font-size: 12px; 
+  text-transform: capitalize;
+}
+
+/* When the badge is rendered in the modal header, adjust spacing */
+.modalHeader .statusBadge {
+  margin: 0 0 0 8px; /* inline next to title */
+  max-width: none;
+}
+
+
+.status-requested {
+  color: var(--status-requested-color);
+  background-color: var(--status-requested-bg-color);
+}
+
+
+.status-in-review {
+  color: var(--status-in-review-color);
+  background-color: var(--status-in-review-bg-color);
+}
+
+
+.status-approved {
+  color: var(--status-approved-color);
+  background-color: var(--status-approved-bg-color);
+}
+
+
+.status-denied {
+  color: var(--status-denied-color);
+  background-color: var(--status-denied-bg-color);
+}
+
+
+.status-unknown {
+  color: var(--status-unknown-color);
+  background-color: var(--status-unknown-bg-color);
+}
+
+.formGrid {
+  display: grid;
+  gap: 12px;
+}
+
+.formField label {
+  font-weight: bold;
+  color: var(--text-gray-dark);
+}
+
+.formField p {
+  margin: 4px 0;
+  color: var(--text-gray);
+}
+
+.fileLink {
+  color: var(--link-blue);
+  text-decoration: underline;
+}
+
+/* Time off modal extras */
+.modalForm .formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+@media (max-width: 600px) {
+  .modalForm .formGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Days summary box for office modal */
+.days-summary-box {
+  border: 1px solid var(--primary-gray);
+  border-radius: 10px;
+  padding: 16px 18px;
+  background: #f7f8f9;
+  max-width: 360px;
+  width: 100%;
+  margin: 0 auto;
+  font-size: 1.05em;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+}
+
+.days-summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+}
+
+.days-summary-row.spaced {
+  margin: 6px 0;
+}
+
+.days-summary-label {
+  font-weight: 600;
+  color: var(--text-blue);
+}
+
+.days-summary-box hr {
+  margin: 10px 0;
+  border: none;
+  border-top: 1px solid var(--primary-gray);
+}
+
+@media (max-width: 480px) {
+  .days-summary-box {
+    max-width: 100%;
+    font-size: 1em;
+  }
+}
+
+/* Value emphasis and remaining color states */
+.days-summary-value {
+  font-weight: 700;
+}
+
+.remainingValue.positive {
+  color: var(--button-primary-submit);
+}
+
+.remainingValue.negative {
+  color: var(--button-danger);
+}
+
+.remainingValue.zero {
+  color: var(--text-gray);
+}
+
+/* Attachment button spacing inside form fields */
+.attachmentBtn {
+  margin-top: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px; /* make it slimmer than default submitBtn */
+  min-width: auto;   /* avoid wide min-width from submitBtn */
+  width: auto;
+}
+
+/* Ensure the compact sizing wins over .submitBtn defaults */
+.submitBtn.attachmentBtn {
+  min-width: auto !important;
+  padding: 6px 12px !important;
+  background-color: var(--text-blue) !important;
+  color: var(--primary-white) !important;
+}
+
+.submitBtn.attachmentBtn:hover {
+  background-color: var(--text-blue) !important; /* keep brand tone */
+  filter: brightness(1.05);
+}
+
+.submitBtn.attachmentBtn:active {
+  transform: scale(0.98);
+}
